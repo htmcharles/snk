@@ -21,7 +21,7 @@
     "webpack-dev-server": "5.0.2"
   },
   "scripts": {
-    "build": "node init && webpack",
-    "dev": "node init && webpack serve"
+    "build": "webpack",
+    "dev": "webpack serve"
   }
 }
